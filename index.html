@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="安徽财经大学2026级新生专属官网—一站式校园生活指南，报到入学、宿舍攻略、食堂美食、学习备考、出行交通全覆盖">
+  <title>安徽财经大学2026级新生专属官网 | 安财新生指南</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero-section{background:linear-gradient(135deg,#1e88e5 0%,#64b5f6 100%);color:#fff;padding:100px 0;text-align:center;position:relative;overflow:hidden}
+    .hero-section h1{font-weight:700;text-shadow:2px 2px 4px rgba(0,0,0,.2)}
+    .guide-card{border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08);transition:transform .3s,box-shadow .3s;background:#fff;height:100%}
+    .guide-card:hover{transform:translateY(-8px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
+    .guide-card .card-img-wrapper{position:relative;height:180px;overflow:hidden}
+    .guide-card .card-img-wrapper img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+    .guide-card:hover .card-img-wrapper img{transform:scale(1.08)}
+    .guide-card .card-body{padding:20px}
+    .guide-card .card-title{color:#1e88e5;font-weight:700}
+    .guide-tag{position:absolute;top:10px;right:10px;background:#ff0050;color:#fff;padding:4px 10px;border-radius:20px;font-size:.75rem;font-weight:600}
+    .source-line{font-size:.8rem;color:#999;margin-top:8px}
+    .douyin-border{border-left:4px solid #ff0050}
+    .quick-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+    .quick-links a{padding:8px 18px;background:#e3f2fd;border-radius:25px;color:#1565c0;text-decoration:none;font-weight:500;transition:all .3s}
+    .quick-links a:hover{background:#1e88e5;color:#fff}
+    .guide-nav-card{display:block;text-decoration:none;color:#333;background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 12px rgba(0,0,0,.06);transition:all .3s;text-align:center;height:100%}
+    .guide-nav-card:hover{transform:translateY(-5px);box-shadow:0 8px 25px rgba(0,0,0,.12);color:#1e88e5}
+    .guide-nav-card .nav-icon{font-size:2.2rem;margin-bottom:10px}
+    .guide-nav-card h6{font-weight:600;margin-bottom:5px}
+    .guide-nav-card p{font-size:.85rem;color:#888;margin:0}
+    @media(max-width:768px){
+      .hero-section{padding:60px 0}.hero-section h1{font-size:1.8rem}
+      .guide-card .card-img-wrapper{height:140px}
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#"><i class="fas fa-university me-2"></i>安财新生指南</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">🏠 首页</a></li>
+        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">📚 学校资讯</a>
+          <ul class="dropdown-menu"><li><a class="dropdown-item" href="pages/school-intro.html">学校简介</a></li><li><a class="dropdown-item" href="pages/campus-map.html">校区地图</a></li><li><a class="dropdown-item" href="pages/departments.html">院系专业</a></li><li><a class="dropdown-item" href="pages/regulations.html">规章制度</a></li><li><a class="dropdown-item" href="pages/contacts.html">官方渠道</a></li></ul>
+        </li>
+        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">🎯 新生攻略</a>
+          <ul class="dropdown-menu"><li><a class="dropdown-item" href="pages/arrival-guide.html">报到入学</a></li><li><a class="dropdown-item" href="pages/dorm-life.html">宿舍生活</a></li><li><a class="dropdown-item" href="pages/dining-guide.html">食堂美食</a></li><li><a class="dropdown-item" href="pages/study-tips.html">学习备考</a></li><li><a class="dropdown-item" href="pages/campus-services.html">便民服务</a></li><li><a class="dropdown-item" href="pages/transportation.html">出行&蚌埠</a></li><li><a class="dropdown-item" href="pages/clubs.html">社团&课余</a></li><li><a class="dropdown-item" href="pages/pitfalls.html">⚠️ 避坑指南</a></li></ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#faq">❓ 常见问题</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">💬 留言板</a></li>
+      </ul>
+      <form class="d-flex ms-3" onsubmit="return false;">
+        <input class="form-control me-2" type="search" placeholder="专业/食堂/宿舍/报到..." id="searchInput" style="width:180px">
+        <button class="btn btn-outline-primary" type="button" onclick="performSearch()"><i class="fas fa-search"></i></button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- 首屏 -->
+<section class="hero-section">
+  <div class="container position-relative">
+    <h1 class="display-4 fw-bold">🎓 欢迎2026级安财新生！</h1>
+    <p class="lead mt-3">一站式校园生活指南 · 报到/宿舍/食堂/学习/出行全覆盖 · 学长学姐真实经验</p>
+    <div class="quick-links mt-4">
+      <a href="pages/arrival-guide.html">🚩 报到攻略</a>
+      <a href="pages/dorm-life.html">🏠 宿舍攻略</a>
+      <a href="pages/dining-guide.html">🍜 美食攻略</a>
+      <a href="pages/study-tips.html">📚 学习攻略</a>
+      <a href="pages/pitfalls.html">⚠️ 避坑指南</a>
+    </div>
+  </div>
+</section>
+
+<!-- 醒目联系方式区 -->
+<div style="background:linear-gradient(135deg,#ff6f00,#ff9800,#ffc107);padding:25px 0;text-align:center;color:#fff">
+  <div class="container">
+    <h4 style="font-weight:700;margin-bottom:15px">🔥 学长联系方式 & 新生群 🔥</h4>
+    <div class="row justify-content-center g-3">
+      <div class="col-md-4"><div style="background:rgba(255,255,255,.15);border-radius:16px;padding:20px;backdrop-filter:blur(10px)">
+        <img src="assets/images/bff1258cbe1c6bccf23bcf5ad6b882e4.jpg" alt="学长微信" style="width:160px;height:160px;border-radius:12px;object-fit:cover;border:3px solid #fff;margin-bottom:8px">
+        <p style="font-weight:600;margin:0;font-size:1.1rem">📱 学长微信</p><p style="margin:0;opacity:.9">aaa17754150523</p>
+      </div></div>
+      <div class="col-md-4"><div style="background:rgba(255,255,255,.15);border-radius:16px;padding:20px;backdrop-filter:blur(10px)">
+        <img src="assets/images/cdbb07d9ba0b252b15a194ff48fca8b5.jpg" alt="备用联系方式" style="width:160px;height:160px;border-radius:12px;object-fit:cover;border:3px solid #fff;margin-bottom:8px">
+        <p style="font-weight:600;margin:0;font-size:1.1rem">📱 联系不上我可以加</p><p style="margin:0;opacity:.9">微信 17754150523</p>
+      </div></div>
+      <div class="col-md-4"><div style="background:rgba(255,255,255,.15);border-radius:16px;padding:20px;backdrop-filter:blur(10px)">
+        <img src="assets/images/aefb9cfb995bb6eb4fecc62ab27f9653.jpg" alt="新生群" style="width:160px;height:160px;border-radius:12px;object-fit:cover;border:3px solid #fff;margin-bottom:8px">
+        <p style="font-weight:600;margin:0;font-size:1.1rem">👥 新生交流群</p><p style="margin:0;opacity:.9">私信拉你进群</p>
+      </div></div>
+    </div>
+    <p style="margin-top:12px;opacity:.85;font-size:.9rem">📌 加学长微信领取新生全套资料 · 进新生群 · 办卡优惠 · 选课教程 · 复习资料 · 二手书 · 快递代取 · 签到软件 · 刷课优惠</p>
+  </div>
+</div>
+
+<div class="container py-5">
+  <!-- 学校资讯 -->
+  <section class="mb-5">
+    <h2 class="section-title">📚 安财学校基础资讯</h2>
+    <p class="text-muted mb-4">官方信息整理 · 校区/院系/制度/渠道一站式查询</p>
+    <div class="row g-4">
+      <div class="col-6 col-md-4 col-lg"><a href="pages/school-intro.html" class="guide-nav-card"><div class="nav-icon">🏫</div><h6>学校简介</h6><p>办学历史·校区·师资·王牌专业</p></a></div>
+      <div class="col-6 col-md-4 col-lg"><a href="pages/campus-map.html" class="guide-nav-card"><div class="nav-icon">🗺️</div><h6>校区地图</h6><p>东/西校区楼栋分布全解析</p></a></div>
+      <div class="col-6 col-md-4 col-lg"><a href="pages/departments.html" class="guide-nav-card"><div class="nav-icon">📖</div><h6>院系专业</h6><p>11个学院·60+专业一览</p></a></div>
+      <div class="col-6 col-md-4 col-lg"><a href="pages/regulations.html" class="guide-nav-card"><div class="nav-icon">📋</div><h6>规章制度</h6><p>军训·宿舍·奖学金·考试</p></a></div>
+      <div class="col-6 col-md-4 col-lg"><a href="pages/contacts.html" class="guide-nav-card"><div class="nav-icon">📞</div><h6>官方渠道</h6><p>官网·公众号·重要电话</p></a></div>
+    </div>
+  </section>
+
+  <!-- 8大攻略 -->
+  <section class="mb-5">
+    <h2 class="section-title">🎯 安财新生校园攻略</h2>
+    <p class="text-muted mb-4">左右图文攻略+实拍轮播+抖音视频嵌入+来源标注</p>
+    <div class="row g-4">
+      <!-- 1. 报到入学 -->
+      <div class="col-lg-6"><div class="guide-card douyin-border"><div class="row g-0"><div class="col-md-5"><div class="card-img-wrapper"><div class="swiper swiper-arrival"><div class="swiper-wrapper"><div class="swiper-slide"><img src="css/7518d8b46e9d4ba13159378ec40239b0.jpg" alt="报到" onerror="this.style.background='#e3f2fd'"></div><div class="swiper-slide"><img src="css/32d076fc71cf0742a1492b600ce7d1e6.jpg" alt="校园指引" onerror="this.style.background='#e3f2fd'"></div></div></div><div class="guide-tag">🔥 必看</div></div></div><div class="col-md-7"><div class="card-body"><h5 class="card-title">🚩 报到入学攻略</h5><p class="card-text">报到流程6步走 · 证件清单不漏带 · 行李攻略 · 接送指引</p><div class="source-line">📌 来源：抖音@安财学长 @安财新生日记</div><a href="pages/arrival-guide.html" class="btn btn-outline-primary btn-sm mt-2">查看完整攻略 →</a></div></div></div></div></div>
+      <!-- 2. 宿舍生活 -->
+      <div class="col-lg-6"><div class="guide-card douyin-border"><div class="row g-0"><div class="col-md-5"><div class="card-img-wrapper"><div class="swiper swiper-dorm"><div class="swiper-wrapper"><div class="swiper-slide"><img src="css/6d404a13adbc9af65b7a3747d6d988ee.jpg" alt="宿舍" onerror="this.style.background='#f3e5f5'"></div><div class="swiper-slide"><img src="css/9b2ac977c503aa4ec25f6ce0d2b06d0b.jpg" alt="书桌" onerror="this.style.background='#f3e5f5'"></div></div></div></div></div><div class="col-md-7"><div class="card-body"><h5 class="card-title">🏠 宿舍生活攻略</h5><p class="card-text">各楼栋对比 · 上床下桌实拍 · 水电收费 · 收纳妙招</p><div class="source-line">📌 来源：抖音@安财学姐 宿舍实拍合集</div><a href="pages/dorm-life.html" class="btn btn-outline-primary btn-sm mt-2">查看完整攻略 →</a></div></div></div></div></div>
+      <!-- 3. 食堂美食 -->
+      <div class="col-lg-6"><div class="guide-card douyin-border"><div class="row g-0"><div class="col-md-5"><div class="card-img-wrapper"><div class="swiper swiper-food"><div class="swiper-wrapper"><div class="swiper-slide"><img src="css/a1af0446cebf6b5619b3a671b3d8f3df.jpg" alt="食堂" onerror="this.style.background='#fff3e0'"></div><div class="swiper-slide"><img src="css/a023d52dd06e0d7294b334b6daf9f91a.jpg" alt="美食" onerror="this.style.background='#fff3e0'"></div></div></div></div></div><div class="col-md-7"><div class="card-body"><h5 class="card-title">🍜 食堂美食攻略</h5><p class="card-text">3大食堂+民族餐厅 · 招牌菜品 · 物价 · 探店实拍</p><div class="source-line">📌 来源：抖音@安财美食探店</div><a href="pages/dining-guide.html" class="btn btn-outline-primary btn-sm mt-2">查看完整攻略 →</a></div></div></div></div></div>
+      <!-- 4. 学习备考 -->
+      <div class="col-lg-6"><div class="guide-card douyin-border"><div class="row g-0"><div class="col-md-5"><div class="card-img-wrapper"><div class="swiper swiper-study"><div class="swiper-wrapper"><div class="swiper-slide"><img src="css/1f6978fd6ae1d21d900193f3976d7bca.jpg" alt="图书馆" onerror="this.style.background='#e3f2fd'"></div><div class="swiper-slide"><img src="css/9b2ac977c503aa4ec25f6ce0d2b06d0b.jpg" alt="自习" onerror="this.style.background='#e3f2fd'"></div></div></div></div></div><div class="col-md-7"><div class="card-body"><h5 class="card-title">📚 学习备考攻略</h5><p class="card-text">图书馆指南 · 选课避坑 · 考证时间表 · 自习地点推荐</p><div class="source-line">📌 来源：抖音@安财学习日常</div><a href="pages/study-tips.html" class="btn btn-outline-primary btn-sm mt-2">查看完整攻略 →</a></div></div></div></div></div>
+      <!-- 5. 便民服务 -->
+      <div class="col-lg-6"><div class="guide-card douyin-border"><div class="row g-0"><div class="col-md-5"><div class="card-img-wrapper"><div class="swiper swiper-svc"><div class="swiper-wrapper"><div class="swiper-slide"><img src="css/a023d52dd06e0d7294b334b6daf9f91a.jpg" alt="快递" onerror="this.style.background='#e0f2f1'"></div></div></div></div></div><div class="col-md-7"><div class="card-body"><h5 class="card-title">🔧 校园便民服务</h5><p class="card-text">快递·医务·理发·澡堂·洗衣·校园卡·网络全指南</p><a href="pages/campus-services.html" class="btn btn-outline-primary btn-sm mt-2">查看完整攻略 →</a></div></div></div></div></div>
+      <!-- 6. 出行交通 -->
+      <div class="col-lg-6"><div class="guide-card douyin-border"><div class="row g-0"><div class="col-md-5"><div class="card-img-wrapper"><div class="swiper swiper-trans"><div class="swiper-wrapper"><div class="swiper-slide"><img src="css/32d076fc71cf0742a1492b600ce7d1e6.jpg" alt="出行" onerror="this.style.background='#eceff1'"></div></div></div></div></div><div class="col-md-7"><div class="card-body"><h5 class="card-title">🚌 出行&蚌埠攻略</h5><p class="card-text">公交线路 · 高铁往返 · 周边商场 · 平价小吃街 · 周末去处</p><a href="pages/transportation.html" class="btn btn-outline-primary btn-sm mt-2">查看完整攻略 →</a></div></div></div></div></div>
+      <!-- 7. 社团活动 -->
+      <div class="col-lg-6"><div class="guide-card douyin-border"><div class="row g-0"><div class="col-md-5"><div class="card-img-wrapper"><div class="swiper swiper-club"><div class="swiper-wrapper"><div class="swiper-slide"><img src="css/1f6978fd6ae1d21d900193f3976d7bca.jpg" alt="社团" onerror="this.style.background='#ffebee'"></div></div></div></div></div><div class="col-md-7"><div class="card-body"><h5 class="card-title">🎭 社团&课余活动</h5><p class="card-text">社团类型 · 招新时间 · 学生会 · 运动会 · 校园活动</p><a href="pages/clubs.html" class="btn btn-outline-primary btn-sm mt-2">查看完整攻略 →</a></div></div></div></div></div>
+      <!-- 8. 避坑指南 -->
+      <div class="col-lg-6"><div class="guide-card" style="border-left:4px solid #f44336"><div class="row g-0"><div class="col-md-5"><div class="card-img-wrapper" style="background:#ffebee;display:flex;align-items:center;justify-content:center;font-size:4rem">⚠️</div></div><div class="col-md-7"><div class="card-body"><h5 class="card-title" style="color:#c62828">⚠️ 避坑指南</h5><p class="card-text">军训避雷 · 选课踩坑 · 兼职骗局 · 消费提醒 · 学长血泪经验</p><a href="pages/pitfalls.html" class="btn btn-outline-danger btn-sm mt-2">必读！→</a></div></div></div></div></div>
+    </div>
+  </section>
+
+  <!-- 搜索 -->
+  <section class="mb-5">
+    <h2 class="section-title">🔍 快速搜索</h2>
+    <div class="search-box"><div class="input-group input-group-lg">
+      <input type="text" class="form-control" placeholder="输入关键词：宿舍、食堂、报到、选课、考证..." id="searchKeyword">
+      <button class="btn btn-primary" type="button" onclick="performSearch()"><i class="fas fa-search me-2"></i>搜索</button>
+    </div>
+    <div class="mt-3"><span class="badge bg-light text-dark me-2 mb-2" onclick="quickSearch('宿舍')" style="cursor:pointer">🏠 宿舍</span><span class="badge bg-light text-dark me-2 mb-2" onclick="quickSearch('食堂')" style="cursor:pointer">🍜 食堂</span><span class="badge bg-light text-dark me-2 mb-2" onclick="quickSearch('报到')" style="cursor:pointer">🚩 报到</span><span class="badge bg-light text-dark me-2 mb-2" onclick="quickSearch('选课')" style="cursor:pointer">📝 选课</span><span class="badge bg-light text-dark me-2 mb-2" onclick="quickSearch('考证')" style="cursor:pointer">📜 考证</span><span class="badge bg-light text-dark me-2 mb-2" onclick="quickSearch('快递')" style="cursor:pointer">📦 快递</span><span class="badge bg-light text-dark me-2 mb-2" onclick="quickSearch('社团')" style="cursor:pointer">🎭 社团</span><span class="badge bg-light text-dark me-2 mb-2" onclick="quickSearch('军训')" style="cursor:pointer">🎖️ 军训</span></div></div>
+    <div id="searchResults" class="mt-4"></div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" class="mb-5"><h2 class="section-title">❓ 新生常见问题</h2><div class="accordion" id="faqAccordion">
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">报到要带什么？</button></h2><div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">录取通知书、身份证+复印件、高中档案、1/2寸照片各6张、银行卡、团组织关系材料。详见<a href="pages/arrival-guide.html">报到攻略</a>。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">宿舍有空调和独立卫浴吗？</button></h2><div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">全部宿舍配有空调！东校为南北苑澡堂（公共浴室），西校为独立卫浴。详见<a href="pages/dorm-life.html">宿舍攻略</a>。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">食堂贵吗？一个月吃饭花多少？</button></h2><div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">一个月2000生活费在蚌埠完全够了。详见<a href="pages/dining-guide.html">美食攻略</a>。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">怎么去学校？高铁到哪个站？</button></h2><div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">高铁到<strong>蚌埠南站</strong>（骑车五分钟到学校！！强烈推荐 🚲）。蚌埠站很远。详见<a href="pages/transportation.html">出行攻略</a>。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">可以转专业吗？难吗？</button></h2><div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">安财转专业不难哦！具体要求可以私信学长拿文件。详见<a href="pages/regulations.html">规章制度</a>。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">宿舍几人间？床多大？有限电吗？</button></h2><div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">东校5人间、西校4人间。床尺寸<strong>0.9×2米</strong>，可以安装床帘。限电800W。详见<a href="pages/dorm-life.html">宿舍攻略</a>。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">寝室有门禁吗？会查寝吗？</button></h2><div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">门禁<strong>23:00</strong>，学生会有时随机查寝。不查卫生，放养。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">寝室会熄灯吗？水电费自己交吗？</button></h2><div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">24小时不断电！水费免费，电费在<strong>安财校e通</strong>小程序自己缴费。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">军训多久？</button></h2><div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">一个月，晒足21天☀️ 不过安财军训不严格。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">快递点在哪里？想开学寄东西！</button></h2><div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body"><strong>东校：</strong>安徽省蚌埠市蚌山区曹山路962号安徽财经大学东校区<br><strong>西校：</strong>安徽省蚌埠市蚌山区宏业路255号安徽财经大学西校区<br>邮政、顺丰、极兔在东操场邮政大厅，南苑食堂旁有快递柜，华城易购二楼还有快递中心。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11">大一可以考四级吗？</button></h2><div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">可以！有的导员还会让班级同学必须参加。高考英语120以下不建议裸考。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq12">期末考试是什么样子的？</button></h2><div id="faq12" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">分<strong>考试课</strong>（学校统一组织）和<strong>考查课</strong>（老师自己组织，较简单）。大一上主要是通识课，注意英语和微积分！</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq13">可以修双学位吗？</button></h2><div id="faq13" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">安财不支持双学位，但支持<strong>辅修</strong>。有需要的同学可以私信学长拿文件。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq14">可以出去租房住吗？</button></h2><div id="faq14" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">可以，但需要申请，一般没有特殊情况导员不会批准。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq15">安财附近有好玩的吗？</button></h2><div id="faq15" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">有！安财就在大学城，好吃好玩很多，距离商业中心也不远！龙子湖公园、万达、吾悦、银泰都很近。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq16">开学会有志愿者吗？需要准备电脑吗？</button></h2><div id="faq16" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">有的！车站高铁站都有学长学姐志愿者帮忙。电脑建议准备一台，很多文件编辑都方便，平板看自己情况。</div></div></div>
+    <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq17">还有更多问题怎么办？</button></h2><div id="faq17" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">私聊学长，任何问题包答复！想进新生群、查课表教程、校园卡攻略等等都有。微信：<strong>aaa17754150523</strong> 😊</div></div></div>
+  </div></section>
+
+  <!-- 留言板 -->
+  <section id="contact" class="mb-5"><h2 class="section-title">💬 留言板</h2>
+    <p class="text-muted mb-3">有问题尽管问，后台会及时回复。提交后刷新页面即可看到。</p>
+    <form class="row g-3" onsubmit="submitMessage(event)">
+      <div class="col-md-6"><input class="form-control" id="name" placeholder="你的称呼" required></div>
+      <div class="col-md-6"><input class="form-control" id="topic" placeholder="问题主题（如：宿舍分配）" required></div>
+      <div class="col-12"><textarea class="form-control" id="message" rows="4" placeholder="请输入你的问题..." required></textarea></div>
+      <div class="col-12"><button class="btn btn-primary" type="submit"><i class="fas fa-paper-plane me-2"></i>提交留言</button></div>
+    </form>
+    <div id="messageList" class="mt-4"></div>
+  </section>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4"><h5>🎓 安财新生指南</h5><p>面向2026级安徽财经大学新生的校园生活一站式平台。内容综合抖音在校生实拍分享，持续更新。</p></div>
+      <div class="col-md-4"><h5>📑 快速导航</h5><div class="row"><div class="col-6"><ul class="list-unstyled"><li><a href="pages/school-intro.html">学校简介</a></li><li><a href="pages/campus-map.html">校区地图</a></li><li><a href="pages/departments.html">院系专业</a></li><li><a href="pages/arrival-guide.html">报到攻略</a></li></ul></div><div class="col-6"><ul class="list-unstyled"><li><a href="pages/dorm-life.html">宿舍生活</a></li><li><a href="pages/dining-guide.html">食堂美食</a></li><li><a href="pages/pitfalls.html">避坑指南</a></li><li><a href="pages/contacts.html">官方渠道</a></li></ul></div></div></div>
+      <div class="col-md-4"><h5>📢 声明</h5><p class="small">本站内容综合抖音平台安徽财经大学在校生公开分享的图文视频，所有素材标注来源，尊重原创。如涉及侵权请联系删除。</p></div>
+    </div>
+    <div class="copyright">© 2026 安财新生指南 | 安徽财经大学新生专属平台 | 非学校官方网站</div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

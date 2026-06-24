@@ -1,0 +1,2 @@
+﻿<!DOCTYPE html>
+<html lang='zh-CN'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>素材管理方案</title><link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'><link rel='stylesheet' href='../css/style.css'></head><body><div class='container py-5'><h1>素材管理方案</h1><p>图片放 assets/images，视频放 assets/videos，来源说明放 assets/douyin。</p></div></body></html>

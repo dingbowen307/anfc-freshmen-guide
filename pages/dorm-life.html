@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>宿舍生活攻略 | 安财2026新生指南</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  .dorm-hero{background:linear-gradient(135deg,#6a1b9a,#ab47bc);color:#fff;padding:50px 0;text-align:center}
+  .dorm-card{border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08);margin-bottom:20px;background:#fff}
+  .dorm-card .card-header{font-weight:700;padding:12px 20px;color:#fff}
+  .tip-box{background:#f3e5f5;padding:15px 20px;border-radius:8px;border-left:4px solid #9c27b0;margin:10px 0}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+  .gallery-item{display:block;border-radius:8px;overflow:hidden;position:relative;cursor:pointer;text-decoration:none}
+  .gallery-item:hover{opacity:.9}
+  .gallery-item img{width:100%;height:160px;object-fit:cover}
+  .gallery-item .caption{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.6);color:#fff;padding:4px 8px;font-size:.7rem}
+  @media(max-width:768px){.gallery{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+  <div class="container"><a class="navbar-brand" href="../index.html"><i class="fas fa-university me-2"></i>安财新生指南</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li>
+      <li class="nav-item"><a class="nav-link" href="school-intro.html">学校介绍</a></li>
+      <li class="nav-item"><a class="nav-link active" href="arrival-guide.html">新生攻略</a></li>
+      <li class="nav-item"><a class="nav-link" href="campus-map.html">校区地图</a></li>
+      <li class="nav-item"><a class="nav-link" href="../index.html#faq">常见问题</a></li>
+    </ul></div>
+  </div>
+</nav>
+
+<section class="dorm-hero"><div class="container"><h1><i class="fas fa-bed me-2"></i>宿舍生活攻略</h1><p class="lead mt-3">各楼栋宿舍实拍 · 上床下桌 · 空调卫浴 · 水电收费 · 收纳妙招</p></div></section>
+
+<div class="container py-5">
+  <!-- 宿舍概况 -->
+  <div class="dorm-card"><div class="card-header bg-purple" style="background:#7b1fa2">🏠 宿舍整体概况</div><div class="card-body">
+    <div class="row g-3">
+      <div class="col-md-3 col-6"><div class="text-center p-3 bg-light rounded"><h4 class="text-purple" style="color:#7b1fa2">4-5人</h4><small>标准间人数</small></div></div>
+      <div class="col-md-3 col-6"><div class="text-center p-3 bg-light rounded"><h4 class="text-purple" style="color:#7b1fa2">上床下桌</h4><small>床铺类型</small></div></div>
+      <div class="col-md-3 col-6"><div class="text-center p-3 bg-light rounded"><h4 class="text-purple" style="color:#7b1fa2">✅ 空调</h4><small>全部配备</small></div></div>
+      <div class="col-md-3 col-6"><div class="text-center p-3 bg-light rounded"><h4 class="text-purple" style="color:#7b1fa2">🚿 独立卫浴</h4><small>西校区</small></div></div>
+    </div>
+  </div></div>
+
+  <!-- 各楼栋详情 -->
+  <div class="dorm-card"><div class="card-header" style="background:#8e24aa">📋 各楼栋宿舍对比</div><div class="card-body">
+    <div class="table-responsive"><table class="table table-bordered">
+      <thead class="table-light"><tr><th>宿舍区</th><th>类型</th><th>卫浴</th><th>空调</th></tr></thead>
+      <tbody>
+        <tr><td>东校1-5号楼</td><td>5人间</td><td>南北苑澡堂</td><td>✅</td></tr>
+        <tr><td>东校6-12号楼</td><td>5人间</td><td>南北苑澡堂</td><td>✅</td></tr>
+        <tr><td>东校13-20号楼</td><td>5人间</td><td>南北苑澡堂</td><td>✅</td></tr>
+        <tr><td>西校宿舍</td><td>4-5人间</td><td>独立卫浴</td><td>✅</td></tr>
+      </tbody>
+    </table></div>
+      </div></div>
+
+  <!-- 水电收费 -->
+  <div class="dorm-card"><div class="card-header" style="background:#9c27b0">💡 水电与收费</div><div class="card-body">
+    <ul><li>⚡ <strong>电费：</strong>安财校e通充值</li>
+      <li>💧 <strong>水费：</strong>冷水免费，热水需刷卡或扫码（洗澡约1-3元/次）</li>
+      <li>🌐 <strong>校园网：</strong>买校园卡一个月39元全国160GB流量，赠送校园网，校园网覆盖全校，找学长办卡有优惠随时联系（微信17754150523）</li>
+      <li>🛒 <strong>饮水：</strong>各楼层有饮水机，或宿舍合买饮水机+桶装水（约8元/桶）</li></ul>
+  </div></div>
+
+  <!-- 收纳技巧 -->
+  <div class="dorm-card"><div class="card-header" style="background:#ab47bc">🧹 收纳与改造技巧</div><div class="card-body">
+    <div class="row g-3">
+            <div class="col-md-4"><div class="tip-box"><strong>桌面置物架</strong><br>增高架+收纳盒，释放桌面空间</div></div>
+      <div class="col-md-4"><div class="tip-box"><strong>挂钩+门后收纳</strong><br>门后挂袋放杂物，墙壁挂钩挂包/钥匙</div></div>
+    </div>
+  </div></div>
+
+  <!-- 实拍图片 -->
+  <div class="dorm-card"><div class="card-header" style="background:#ce93d8;color:#333">📸 宿舍实拍（来源抖音安财在校生）</div><div class="card-body">
+    <div class="gallery">
+      <a href="../assets/douyin/dorm/534db83febc5cdcee44bf3f880126451.jpg" target="_blank" class="gallery-item" title="点击查看大图"><img src="../assets/douyin/dorm/534db83febc5cdcee44bf3f880126451.jpg" alt="宿舍床和柜子" onerror="this.style.background='#f3e5f5'"><div class="caption">📷 床和柜子尺寸实拍 · 点击查看大图</div></a>
+      <a href="../assets/douyin/dorm/75fd20b8650004cae6c3eaf4c86349e2.jpg" target="_blank" class="gallery-item" title="点击查看大图"><img src="../assets/douyin/dorm/75fd20b8650004cae6c3eaf4c86349e2.jpg" alt="宿舍实拍2" onerror="this.style.background='#f3e5f5'"><div class="caption">📷 床和柜子尺寸实拍 · 点击查看大图</div></a>
+      <a href="../assets/douyin/dorm/2a8db8569779ba228b80d61d9c645f6b.jpg" target="_blank" class="gallery-item" title="点击查看大图"><img src="../assets/douyin/dorm/2a8db8569779ba228b80d61d9c645f6b.jpg" alt="宿舍实拍3" onerror="this.style.background='#f3e5f5'"><div class="caption">📷 床和柜子尺寸实拍 · 点击查看大图</div></a>
+    </div>
+  </div></div>
+
+  <div class="video-container mt-3"><iframe src="about:blank" data-src="douyin-embed" allowfullscreen title="安财宿舍改造视频"></iframe></div>
+  <small class="text-muted">🎬 来源：抖音@安财宿舍改造合集 · 扫码观看完整视频教程</small>
+</div>
+
+<footer><div class="container"><div class="row"><div class="col-md-6"><h5>安财新生指南</h5><p>面向2026级新生的校园生活入口。</p></div></div><div class="copyright">© 2026 安财新生指南</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

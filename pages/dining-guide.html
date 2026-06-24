@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>食堂美食攻略 | 安财2026新生指南</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  .food-hero{background:linear-gradient(135deg,#e65100,#ff9800);color:#fff;padding:50px 0;text-align:center}
+  .food-card{border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08);margin-bottom:20px;background:#fff}
+  .food-card .card-header{font-weight:700;padding:12px 20px;background:#ff9800;color:#fff}
+  .dish-item{display:flex;justify-content:space-between;align-items:center;padding:10px 15px;border-bottom:1px solid #f5f5f5}
+  .dish-item:last-child{border-bottom:none}
+  .price-tag{background:#fff3e0;color:#e65100;padding:3px 10px;border-radius:12px;font-weight:600;font-size:.85rem}
+  .canteen-tabs .nav-link{color:#e65100;font-weight:500}
+  .canteen-tabs .nav-link.active{background:#ff9800;color:#fff}
+  @media(max-width:768px){.dish-item{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+  <div class="container"><a class="navbar-brand" href="../index.html"><i class="fas fa-university me-2"></i>安财新生指南</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li><li class="nav-item"><a class="nav-link" href="school-intro.html">学校介绍</a></li>
+      <li class="nav-item"><a class="nav-link active" href="arrival-guide.html">新生攻略</a></li>
+      <li class="nav-item"><a class="nav-link" href="campus-map.html">校区地图</a></li>
+      <li class="nav-item"><a class="nav-link" href="../index.html#faq">常见问题</a></li>
+    </ul></div>
+  </div>
+</nav>
+
+<section class="food-hero"><div class="container"><h1><i class="fas fa-utensils me-2"></i>食堂美食攻略</h1><p class="lead mt-3">南苑食堂 + 北苑食堂 · 招牌窗口 · 物价参考 · 探店实拍</p></div></section>
+
+<div class="container py-5">
+  <ul class="nav nav-pills canteen-tabs mb-4 justify-content-center" id="canteenTab">
+    <li class="nav-item"><a class="nav-link active" data-bs-toggle="pill" href="#c1">🍚 北苑食堂</a></li>
+    <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#c2">🍜 第二食堂</a></li>
+    <li class="nav-item"><a class="nav-link" data-bs-toggle="pill" href="#westc">🏛️ 西校食堂</a></li>
+  </ul>
+
+  <div class="tab-content">
+    <div class="tab-pane fade show active" id="c1">
+      <div class="food-card"><div class="card-header">📍 北苑食堂</div><div class="card-body">
+        <p class="text-muted">⏰ 早餐 6:30-8:30 | 午餐 11:00-13:00 | 晚餐 17:00-19:00</p>
+        <div class="dish-item"><span>🍳 鸡蛋饼+豆浆</span><span class="price-tag">3元</span></div>
+        <div class="dish-item"><span>🍜 牛肉面</span><span class="price-tag">10元</span></div>
+        <div class="dish-item"><span>🍚 两荤一素套餐</span><span class="price-tag">10-15元</span></div>
+        <div class="dish-item"><span>🥟 饺子（15个）</span><span class="price-tag">12元</span></div>
+        <div class="dish-item"><span>🍳 蛋炒饭</span><span class="price-tag">8元</span></div>
+        <p class="mt-3"><span class="badge bg-success">⭐ 推荐</span> 北苑食堂早餐最丰富，鸡蛋饼+豆浆是早八人的标配。午餐大锅菜性价比最高。</p>
+      </div></div>
+    </div>
+    <div class="tab-pane fade" id="c2">
+      <div class="food-card"><div class="card-header">📍 南苑食堂</div><div class="card-body">
+                <div class="dish-item"><span>🍗 黄焖鸡米饭</span><span class="price-tag">15元</span></div>
+        <div class="dish-item"><span>🍲 塔斯汀</span><span class="price-tag">12-20元</span></div>
+        <div class="dish-item"><span>🍝 临榆炸鸡腿</span><span class="price-tag">10元</span></div>
+        <div class="dish-item"><span>🥘 沪上阿姨</span><span class="price-tag">15元</span></div>
+        <p class="mt-3"><span class="badge bg-danger">🔥 人气最高</span> 二食堂被称为"网红食堂"，黄焖鸡和麻辣烫是排队王。</p>
+      </div></div>
+    </div>
+    <div class="tab-pane fade" id="westc">
+      <div class="food-card"><div class="card-header">📍 西校区食堂</div><div class="card-body">
+        <p>风味餐厅为主，小炒窗口丰富。如果去西校区上课，可以顺便体验。</p>
+        <div class="dish-item"><span>🍳 小炒肉</span><span class="price-tag">15元</span></div>
+        <div class="dish-item"><span>🥬 时蔬</span><span class="price-tag">5-8元</span></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="alert alert-warning mt-4"><i class="fas fa-star me-2"></i><strong>整体物价参考：</strong>早餐3-8元 · 午/晚餐10-18元 · 月均伙食费约800-1200元</div>
+  <div class="video-container mt-3"><iframe src="about:blank" data-src="douyin-embed" allowfullscreen title="安财美食探店"></iframe></div>
+  <p class="text-muted text-center mt-3">📌 以上信息来源于抖音@安财美食探店 @安财吃货日记 实拍分享</p>
+</div>
+
+<footer><div class="container"><div class="row"><div class="col-md-6"><h5>安财新生指南</h5><p>面向2026级新生的校园生活入口。</p></div></div><div class="copyright">© 2026 安财新生指南</div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
